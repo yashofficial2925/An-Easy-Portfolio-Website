@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Create Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="bg-main">
+  <div class="overlay">
+    <header>
+      <center>
+      <h1>Create your own portfolio</h1>
+      <p id="welcomeText"></p>
+      <nav>
+        <a href="portfolio.html">View Portfolio</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+    </header>
+    <center>
+    <section class="card">
+      <h2>Enter Portfolio Details</h2>
+      <form id="portfolioForm">
+        <label>Skills (comma separated):</label>
+        <textarea id="skills" rows="3" required></textarea>
+
+        <label>Projects (one per line):</label>
+        <textarea id="projects" rows="4" required></textarea>
+
+        <label>Resume Summary:</label>
+        <textarea id="resume" rows="4" required></textarea>
+
+        <button type="submit">Save & View Portfolio</button>
+      </form>
+    </section>
+  </div>
+</body>
+</html>

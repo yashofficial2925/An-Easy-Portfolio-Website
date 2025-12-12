@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Blog</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="top-bar">
+    <center>
+    <h1>Blog</h1>
+    <nav>
+      <a href="main.html">Main</a>
+      <a href="portfolio.html">Portfolio</a>
+    </nav>
+  </header>
+<center>
+  <section class="card">
+    <h2>Add a New Blog Idea</h2>
+    <form id="blogForm">
+      <label>Blog Title:</label>
+      <input type="text" id="blogTitle" required>
+
+      <label>Your Idea:</label>
+      <textarea id="blogContent" rows="2" required></textarea>
+
+      <button type="submit">Add Blog</button>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>Your Blogs</h2>
+    <div id="blogList"></div>
+  </section>
+</body>
+</html>
